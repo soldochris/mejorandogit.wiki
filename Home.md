@@ -1,3 +1,3 @@
 Welcome to the mejorandogit wiki!
 
-Hola
+Hola, para colaborar en el proyecto debes utilizar GIT.
